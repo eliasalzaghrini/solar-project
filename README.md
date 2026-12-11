@@ -25,7 +25,7 @@ cd report && latexmk -pdf main.tex    # builds report/main.pdf
 
 - Dates are ISO 8601 (`2026-06-01`). Energy in kWh, irradiation in kWh/m², temperature in °C.
 - Never edit `data/generation_2026.csv` by hand; cleaning lives in `scripts/`.
-- One task per commit; the message says *what* and *why*.
+- One task per commit; the message says *what* and *why*. Additional text - adding more
 
 ## Sources
 
